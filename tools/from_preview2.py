@@ -78,6 +78,13 @@ page = f'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>נעמי שטיינברג ג׳ושוע · טיפול פסיכודינמי בתל אביב ובאונליין</title>
 {meta}
+<link rel="canonical" href="https://naomisteinberg-msw.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="נעמי שטיינברג ג׳ושוע">
+<meta property="og:title" content="נעמי שטיינברג ג׳ושוע · טיפול פסיכודינמי לנשים ונערות">
+<meta property="og:description" content="עובדת סוציאלית קלינית (MSW). טיפול פרטני בגישה פסיכודינמית, בקליניקה בתל אביב ובאונליין.">
+<meta property="og:image" content="https://naomisteinberg-msw.com/images/naomi.jpg">
 {fonts}
 <link rel="stylesheet" href="/css/site.css">
 </head>
@@ -96,6 +103,9 @@ base = f'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{% if title %}}{{{{ title }}}} · {{% endif %}}נעמי שטיינברג ג׳ושוע</title>
 {{% if description %}}<meta name="description" content="{{{{ description }}}}">{{% endif %}}
+<link rel="canonical" href="https://naomisteinberg-msw.com{{ page.url }}">
+<meta property="og:title" content="{{ title }} · נעמי שטיינברג ג׳ושוע">
+<meta property="og:image" content="https://naomisteinberg-msw.com/images/naomi.jpg">
 {fonts}
 <link rel="stylesheet" href="/css/site.css">
 </head>
