@@ -6,7 +6,7 @@
    LAYOUT everything centred in one column; services band in three columns on laptop, stacked on phone */
 :root{color-scheme:light;--bg:#EFECE7;--paper:#F6F4F0;--ink:#1E2426;--soft:#4A5153;--slate:#1F3A3E;--slate-2:#2C4A4E;--btn:#1C2A2D;--terra:#A9645A;--line:#D9D4CC}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.8 "Nunito","Heebo",Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.6 "Carlito","Assistant",Arial,sans-serif;overflow-x:clip}
 .pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .in{max-width:1080px;margin-inline:auto}
 .serif{font-family:"Lora","Frank Ruhl Libre",serif}
@@ -20,7 +20,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.8 "Nunito"
 .bar .cta{position:absolute;left:0;opacity:0;pointer-events:none;transition:opacity .3s}
 .bar.stuck .cta{opacity:1;pointer-events:auto}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:6}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 40px;background:var(--btn);color:#fff;text-decoration:none;font:600 1.05rem/1 "Nunito","Heebo",sans-serif;border:1px solid var(--btn);transition:background .25s,color .25s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 40px;background:var(--btn);color:#fff;text-decoration:none;font:600 1.05rem/1 "Carlito","Assistant",sans-serif;border:1px solid var(--btn);transition:background .25s,color .25s}
 .btn:hover{background:transparent;color:var(--btn)}
 .btn.sm{min-height:42px;padding:0 20px;font-size:.95rem}
 .btn.light{background:transparent;color:#fff;border-color:#fff}
@@ -28,7 +28,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero{position:relative;text-align:center;color:#fff;padding-block:clamp(110px,16vw,190px);background-color:var(--terra);background-image:url("/images/stone.jpg");background-size:cover;background-position:center}
 .hero h2{font:500 clamp(2.3rem,5.4vw,3.9rem)/1.15 "Lora","Frank Ruhl Libre",serif;margin:0 0 18px;text-shadow:0 1px 18px rgba(60,25,20,.25)}
 .winn{text-align:center;font:500 clamp(1.5rem,3vw,2.1rem)/1.35 "Lora","Frank Ruhl Libre",serif;color:#fff;margin:0 auto 16px}
-.winn span{display:block;font:500 .95rem/1.4 "Nunito","Heebo",sans-serif;letter-spacing:.05em;color:#E9DDD6;margin-top:8px}
+.winn span{display:block;font:500 .95rem/1.4 "Carlito","Assistant",sans-serif;letter-spacing:.05em;color:#E9DDD6;margin-top:8px}
 .top{position:relative}
 .portal{position:absolute;left:max(5vw,16px);top:44px}
 @media(max-width:800px){.portal{position:static;margin-top:14px}}
@@ -51,7 +51,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .chips li{background:var(--slate-2);padding:10px 22px;font-size:1.05rem}
 .chips li.main{background:#E9DDD6;color:var(--ink);font-weight:500}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.cols h3{font:600 1rem/1.4 "Nunito","Heebo",sans-serif;letter-spacing:.04em;margin:0 0 12px;color:#fff}
+.cols h3{font:600 1rem/1.4 "Carlito","Assistant",sans-serif;letter-spacing:.04em;margin:0 0 12px;color:#fff}
 .cols p{margin:0;color:#D9E0DE}
 .contact{background:var(--paper);padding-block:clamp(56px,8vw,96px);text-align:center}
 .contact h2{font:500 clamp(1.8rem,3.6vw,2.4rem)/1.25 "Lora","Frank Ruhl Libre",serif;margin:0 0 14px}
@@ -68,7 +68,7 @@ footer .em{grid-column:1/-1;border-top:1px solid #34444A;padding-top:18px;font-s
 
 .about .edu{max-width:640px;margin:44px auto 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .about .edu li{padding:12px 0;border-bottom:1px solid var(--line);font-size:1rem}
-.about .edu h3{font:600 1rem/1.4 "Nunito","Heebo",sans-serif;letter-spacing:.04em;color:var(--soft);margin:0;padding:14px 0 6px}
+.about .edu h3{font:600 1rem/1.4 "Carlito","Assistant",sans-serif;letter-spacing:.04em;color:var(--soft);margin:0;padding:14px 0 6px}
 .services h2,.block h2{font:500 clamp(1.8rem,3.6vw,2.5rem)/1.25 "Lora","Frank Ruhl Libre",serif;margin:0 0 18px;text-align:center}
 .services .quote{font:400 clamp(1.2rem,2.2vw,1.45rem)/1.6 "Lora","Frank Ruhl Libre",serif;max-width:42ch;margin:0 auto 18px;text-align:center;color:#fff}
 .services .lead{max-width:640px;margin:0 auto 48px;text-align:center;color:#D9E0DE}
@@ -78,7 +78,7 @@ footer .em{grid-column:1/-1;border-top:1px solid #34444A;padding-top:18px;font-s
 .sq details:hover{background:#355559}
 .sq summary{list-style:none;cursor:pointer;min-height:130px;display:flex;flex-direction:column;justify-content:space-between;padding:22px;font:500 1.25rem/1.3 "Lora","Frank Ruhl Libre",serif;color:#fff}
 .sq summary::-webkit-details-marker{display:none}
-.sq summary::after{content:"קראו עוד +";font:500 .9rem/1 "Nunito","Heebo",sans-serif;color:#E9DDD6}
+.sq summary::after{content:"קראו עוד +";font:500 .9rem/1 "Carlito","Assistant",sans-serif;color:#E9DDD6}
 .sq details[open] summary::after{content:"סגירה −"}
 .sq details[open]{background:#E9DDD6}
 .sq details[open] summary{color:var(--ink)}
@@ -92,7 +92,7 @@ footer .em{grid-column:1/-1;border-top:1px solid #34444A;padding-top:18px;font-s
 .steps{list-style:none;margin:0 0 48px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;counter-reset:s}
 .steps li{counter-increment:s;text-align:center}
 .steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:52px;height:52px;margin:0 auto 14px;border:1px solid var(--ink);border-radius:50%;font:500 1.4rem/1 "Lora","Frank Ruhl Libre",serif}
-.steps h3,.points h3{font:600 1.1rem/1.4 "Nunito","Heebo",sans-serif;margin:0 0 8px}
+.steps h3,.points h3{font:600 1.1rem/1.4 "Carlito","Assistant",sans-serif;margin:0 0 8px}
 .steps p,.points p{margin:0;font-size:1rem;color:var(--soft)}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
 .facts div{padding:22px 12px}
@@ -108,7 +108,7 @@ footer .em{grid-column:1/-1;border-top:1px solid #34444A;padding-top:18px;font-s
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;list-style:none;padding:20px 0;font:500 1.15rem/1.4 "Lora","Frank Ruhl Libre",serif;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:"Nunito","Heebo",sans-serif;font-size:1.4rem;line-height:1;transition:transform .3s}
+.faq summary::after{content:"+";font-family:"Carlito","Assistant",sans-serif;font-size:1.4rem;line-height:1;transition:transform .3s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{margin:0 0 18px;color:var(--soft)}
 .intro-txt{max-width:560px;margin:0 auto 34px!important;color:var(--soft)}
@@ -125,7 +125,7 @@ footer .em{grid-column:1/-1;border-top:1px solid #34444A;padding-top:18px;font-s
 .lines{flex-direction:column;align-items:flex-start;gap:6px}
 form{background:var(--bg);padding:28px;display:grid;gap:16px}
 form label{display:block;font-weight:600;font-size:.95rem;margin-bottom:6px}
-form input,form select,form textarea{width:100%;font:16px/1.4 "Nunito","Heebo",sans-serif;padding:12px 14px;border:1px solid #BDB6AC;background:#fff;color:var(--ink);border-radius:0}
+form input,form select,form textarea{width:100%;font:16px/1.4 "Carlito","Assistant",sans-serif;padding:12px 14px;border:1px solid #BDB6AC;background:#fff;color:var(--ink);border-radius:0}
 form textarea{min-height:96px;resize:vertical}
 form .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 form .btn{width:100%;cursor:pointer}
