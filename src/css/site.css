@@ -86,7 +86,7 @@ h2.t{font:500 clamp(1.55rem,3vw,2rem)/1.25 var(--hf);text-align:center;margin:0 
 .about{text-align:center}
 .about .txt{max-width:540px;margin:0 auto 34px;font-size:1rem;line-height:1.55}
 .about .txt p{margin:0 0 .8em}
-.person img{width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:50% 22%;display:block;margin:0 auto 10px}
+.person img{width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:50% 50%;display:block;margin:0 auto 10px}
 .person b{display:block;font:500 1.02rem/1.4 var(--hf)}
 .person span{color:var(--soft);font-size:.9rem}
 .edu{max-width:540px;margin:30px auto 0;padding:0;list-style:none;font-size:.93rem;color:var(--soft)}
