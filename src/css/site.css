@@ -78,8 +78,8 @@ h2.t{font:500 clamp(1.55rem,3vw,2rem)/1.25 var(--hf);text-align:center;margin:0 
 .sq details p{margin:0;padding:0 18px 18px;color:var(--ink);font-size:.95rem;animation:up .45s both}
 .grp{text-align:center;font-size:.9rem;font-weight:600;color:#fff;margin:0 0 12px}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto 30px;max-width:860px;padding:0;list-style:none}
-.chips li{padding:8px 18px;font-size:.95rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);color:#EEF0F4;transition:background .3s}
-.chips li:hover{background:rgba(255,255,255,.08)}
+.chips li{padding:8px 18px;font-size:.95rem;border-radius:999px;background:#CF9B92;border:1px solid #CF9B92;color:var(--ink);transition:background .3s}
+.chips li:hover{background:#D9A9A0}
 .chips.main li{background:var(--rose-l);color:var(--ink);border-color:var(--rose-l);font-weight:600}
 .chips:last-child{margin-bottom:0}
 /* about */
