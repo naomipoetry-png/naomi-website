@@ -76,7 +76,7 @@ page = f'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>נעמי שטיינברג ג׳ושוע · טיפול דינאמי בתל אביב ובאונליין</title>
+<title>נעמי שטיינברג ג׳ושוע · טיפול פסיכודינמי בתל אביב ובאונליין</title>
 {meta}
 {fonts}
 <link rel="stylesheet" href="/css/site.css">
