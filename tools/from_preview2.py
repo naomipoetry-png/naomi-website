@@ -120,7 +120,7 @@ base = f'''<!doctype html>
 <script>
 {{
   const site = document.getElementById('site');
-  addEventListener('scroll', () => site.classList.toggle('stuck', scrollY > 60), {{ passive: true }});
+  addEventListener('scroll', () => site.classList.toggle('stuck', site.classList.contains('stuck') ? scrollY > 20 : scrollY > 140), {{ passive: true }});
 }}
 </script>
 </body>

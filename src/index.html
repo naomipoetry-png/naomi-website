@@ -44,7 +44,7 @@
   <p class="hq fade">״תענוג להסתתר, אבל אסון לא להימצא״</p>
   <span class="cite fade">דונלד ויניקוט</span>
   <h2 class="fade d2">טיפול פרטני לנשים ונערות</h2>
-  <p class="lead fade d2">ליווי במצבי חיים שונים: היריון ואחרי לידה, המעבר לאימהות, חרדה ודיכאון, אבל ואובדן ומעברים בחיים</p>
+  <p class="lead fade d2">ליווי נשים ונערות בחרדה ודיכאון, במשברים ומעברים בחיים, בהיריון, אחרי לידה ובאימהות.</p>
   <a class="btn fade d3" href="#contact">לקביעת פגישת היכרות</a>
 </section>
 
@@ -67,13 +67,9 @@
       <details class="rv d3"><summary>פגישה קבועה בכל שבוע</summary><p>50 דקות, באותו יום ובאותה שעה. הקביעות יוצרת ביטחון ויציבות, שמאפשרים להעמיק.</p></details>
       <details class="rv"><summary>השינוי נמשך גם אחרי הטיפול</summary><p>מחקרים מראים שהשיפור בטיפול פסיכודינמי נמשך ואף מתחזק אחרי סיומו, כי הוא נשען על הבנה עצמית.</p></details>
     </div>
-    <p class="grp rv">המיקוד שלי</p>
-    <ul class="chips main">
-      <li class="rv">המעבר לאימהות</li><li class="rv">היריון ואחרי לידה</li><li class="rv">אימהות להט״בית</li><li class="rv">זוגיות לסבית</li>
-    </ul>
-    <p class="grp rv">אני מלווה גם</p>
+    <p class="grp rv">תחומי טיפול</p>
     <ul class="chips">
-      <li class="rv d2">נערות ומתבגרות</li><li class="rv d2">משברי חיים ומעברים</li><li class="rv d2">חרדה</li><li class="rv d2">דיכאון</li><li class="rv d2">אבל ואובדן</li><li class="rv d3">מערכות יחסים</li><li class="rv d3">הדרכת הורים</li><li class="rv d3">נשים ובריאות האישה</li><li class="rv d3">הפלה</li>
+      <li class="rv">חרדה</li><li class="rv">דיכאון</li><li class="rv">משברי חיים ומעברים</li><li class="rv">נערות ומתבגרות</li><li class="rv">מערכות יחסים</li><li class="rv">אבל ואובדן</li><li class="rv d2 m">היריון ואחרי לידה</li><li class="rv d2 m">המעבר לאימהות</li><li class="rv d2 m">הדרכת הורים</li><li class="rv d2 m">אימהות להט״בית</li><li class="rv d2 m">זוגיות לסבית</li><li class="rv d2 m">נשים ובריאות האישה</li><li class="rv d2 m">הפלה</li>
     </ul>
   </div>
 </section>
@@ -83,7 +79,7 @@
     <h2 class="t rv">עליי</h2>
     <div class="txt rv">
       <p>עובדת סוציאלית קלינית, בוגרת תואר שני (MSW) במגמת טיפול ישיר באוניברסיטה העברית. מעניקה טיפול פרטני בגישה פסיכודינמית לנשים ונערות.</p>
-      <p>כעובדת סוציאלית אני מתבוננת באדם יחד עם הסביבה שבה גדל. במרכז העבודה שלי עומדות אימהות והורות, לצד הדרכת הורים, משברי חיים, חרדה ודיכאון. יש לי גם ניסיון קליני בליווי משפחות, הורים ונערות.</p>
+      <p>כעובדת סוציאלית אני מתבוננת באדם יחד עם הסביבה שבה גדל. אני מלווה נשים ונערות בחרדה, דיכאון ומשברי חיים, ויש לי עניין מיוחד בהיריון, בלידה ובמעבר לאימהות. יש לי גם ניסיון קליני בליווי משפחות, הורים ונערות.</p>
     </div>
     <div class="person rv d2">
       <img src="/images/naomi.jpg" alt="נעמי שטיינברג ג׳ושוע, מחייכת, בסוודר בהיר" width="140" height="140">
@@ -198,7 +194,7 @@
   }));
   let stuck = false;
   const onScroll = () => {
-    const s = scrollY > 60;
+    const s = stuck ? scrollY > 20 : scrollY > 140;
     if (s !== stuck) { stuck = s; site.classList.toggle('stuck', s); }
     let cur = links[0];
     links.forEach(n => { const t = document.getElementById(n.getAttribute('href').slice(1)); if (t && t.getBoundingClientRect().top - site.offsetHeight < innerHeight * .4) cur = n; });
