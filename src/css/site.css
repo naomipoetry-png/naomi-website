@@ -28,7 +28,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero{position:relative;text-align:center;color:#fff;padding-block:clamp(110px,16vw,190px);background-color:var(--terra);background-image:url("/images/stone.jpg");background-size:cover;background-position:center}
 .hero h2{font:500 clamp(2.3rem,5.4vw,3.9rem)/1.15 "Lora","Frank Ruhl Libre",serif;margin:0 0 18px;text-shadow:0 1px 18px rgba(60,25,20,.25)}
 .winn{text-align:center;font:500 clamp(1.5rem,3vw,2.1rem)/1.35 "Lora","Frank Ruhl Libre",serif;color:#fff;margin:0 auto 16px}
-.winn span{display:block;font:500 .95rem/1.4 "Carlito","Assistant",sans-serif;letter-spacing:.05em;color:#E9DDD6;margin-top:8px}
+.winn span{display:block;font:500 .95rem/1.4 "Nunito","Heebo",sans-serif;letter-spacing:.05em;color:#E9DDD6;margin-top:8px}
 .top{position:relative}
 .portal{position:absolute;left:max(5vw,16px);top:44px}
 @media(max-width:800px){.portal{position:static;margin-top:14px}}
@@ -47,6 +47,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .person span{color:var(--soft);font-size:.98rem}
 .services{background:var(--slate);color:#EEF1EF;padding-block:clamp(56px,8vw,96px)}
 .services .label{color:#fff;font-weight:600}
+.services .label,.services .quote{font-family:"Nunito","Heebo",sans-serif;line-height:1.8}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:0 auto 64px;max-width:900px;padding:0;list-style:none}
 .chips li{background:var(--slate-2);padding:10px 22px;font-size:1.05rem}
 .chips li.main{background:#E9DDD6;color:var(--ink);font-weight:500}
