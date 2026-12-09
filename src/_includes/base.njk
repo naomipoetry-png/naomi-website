@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} · {% endif %}נעמי שטיינברג ג׳ושוע</title>
+{% if description %}<meta name="description" content="{{ description }}">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Nunito:wght@400;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<div class="top pad">
+  <h1>נעמי שטיינברג ג׳ושוע</h1>
+  <p class="sub">עובדת סוציאלית קלינית (MSW) · מ.ר. 57406 · תל אביב</p>
+  <a class="btn sm portal" href="/#portal" title="יחובר למערכת הניהול שתבחרי">אזור אישי</a>
+</div>
+<nav class="bar pad" id="bar" aria-label="ניווט">
+  <div class="in">
+    <a class="nav" href="/#home">ראשי</a>
+    <a class="nav" href="/#about">עליי</a>
+    <a class="nav" href="/#services">טיפול דינאמי</a>
+    <a class="nav mh" href="/#process">איך זה עובד</a>
+    <a class="nav mh" href="/#faq">שאלות</a>
+    <a class="nav mh" href="/blog/">מאמרים</a>
+    <a class="nav" href="/#contact">יצירת קשר</a>
+    <a class="btn sm cta" href="/#contact">לקביעת פגישה</a>
+  </div>
+</nav>
+<main>
+{{ content | safe }}
+</main>
+<footer class="pad">
+  <div class="in">
+    <div><b>נעמי שטיינברג ג׳ושוע</b>עובדת סוציאלית קלינית (MSW) · מ.ר. 57406</div>
+    <div><b>מקום המפגש</b>תל אביב · אונליין</div>
+    <div><a href="/blog/" style="color:#fff">מאמרים</a> · <a href="https://www.instagram.com/therapywithnaomi/" style="color:#fff" target="_blank" rel="noopener">אינסטגרם</a></div>
+    <div class="em">במצב חירום נפשי: ער״ן 1201 · סה״ר באתר sahar.org.il</div>
+  </div>
+</footer>
+<script>
+{
+  const bar = document.getElementById('bar');
+  addEventListener('scroll', () => bar.classList.toggle('stuck', bar.getBoundingClientRect().top <= 1 && scrollY > 40), { passive: true });
+}
+</script>
+</body>
+</html>

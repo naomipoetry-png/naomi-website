@@ -1,0 +1,26 @@
+backend:
+  name: github
+  repo: naomipoetry-png/naomi-website
+  branch: main
+
+locale: he
+site_url: /
+media_folder: src/images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: posts
+    label: מאמרים
+    label_singular: מאמר
+    folder: src/posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{title}}"
+    summary: "{{title}}"
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: כותרת, widget: string }
+      - { name: date, label: תאריך, widget: datetime, date_format: DD/MM/YYYY, time_format: false, format: YYYY-MM-DD }
+      - { name: description, label: "תקציר קצר (מופיע ברשימת המאמרים)", widget: text, required: false }
+      - { name: draft, label: "טיוטה (לא מתפרסם באתר)", widget: boolean, default: false }
+      - { name: body, label: תוכן, widget: markdown }
+

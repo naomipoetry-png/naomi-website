@@ -1,0 +1,24 @@
+---
+layout: base.njk
+title: מאמרים
+description: מחשבות ומאמרים על טיפול דינאמי, אימהות והורות, מאת נעמי שטיינברג ג׳ושוע.
+---
+<section class="block pad">
+  <div class="in">
+    <span class="label">מאמרים</span>
+    <h1 class="serif" style="font-weight:500;font-size:clamp(2rem,4.4vw,2.8rem);text-align:center;margin:0 0 40px">מחשבות על טיפול</h1>
+    {% if collections.posts.length %}
+    <ul class="post-list">
+      {% for post in collections.posts %}
+      <li><a href="{{ post.url }}">
+        <h2>{{ post.data.title }}</h2>
+        <span class="post-meta">{{ post.date | heDate }}</span>
+        {% if post.data.description %}<p>{{ post.data.description }}</p>{% endif %}
+      </a></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">בקרוב יעלו כאן מאמרים.</p>
+    {% endif %}
+  </div>
+</section>
