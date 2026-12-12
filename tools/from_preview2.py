@@ -14,7 +14,7 @@ css = css.replace('url("stone.jpg")', 'url("/images/stone.jpg")').replace('url("
 css = re.sub(r'\.vt[^{]*\{[^}]*\}\n', '', css)
 css += '''
 /* inner pages */
-.block{padding-block:clamp(48px,7vw,84px)}
+.block{padding-block:clamp(26px,3.5vw,44px) clamp(48px,7vw,84px)}
 .serif{font-family:var(--hf)}
 .post-list{list-style:none;margin:0 auto;padding:0;max-width:720px;border-top:1px solid var(--line)}
 .post-list li{border-bottom:1px solid var(--line)}
@@ -37,6 +37,7 @@ css += '''
 .legal{max-width:680px;margin-inline:auto;line-height:1.75}
 .legal h1{font:500 clamp(1.8rem,4vw,2.4rem)/1.25 var(--hf);text-align:center;margin:0 0 24px}
 .legal h2{font:500 1.25rem/1.3 var(--hf);margin:1.6em 0 .4em}
+.legal .upd{text-align:center;color:var(--soft);font-size:.92rem;margin:-14px 0 8px}
 '''
 (root / 'src/css/site.css').write_text(css)
 
@@ -54,8 +55,7 @@ body = sub1(r"\n  const root = document\.getElementById\('root'\).*?setV\('vB'\)
 body = body.replace('src="naomi.jpg"', 'src="/images/naomi.jpg"')
 # client portal: waits for Naomi's choice of system
 body = sub1(r'\s*<a class="btn sm portal" href="#portal">אזור אישי</a>', '', body)
-body = sub1(r'(      <li><a href="#contact">יצירת קשר</a></li>)', r'      <li class="mh"><a href="/blog/">מאמרים</a></li>\n\1', body)
-body = sub1(r'<a href="#access">הצהרת נגישות</a>', '<span><a href="/blog/">מאמרים</a> · <a href="https://www.instagram.com/therapywithnaomi/" target="_blank" rel="noopener">אינסטגרם</a> · <a href="/access/">הצהרת נגישות</a></span>', body)
+body = body.replace('href="blog.html"', 'href="/blog/"').replace('href="access.html"', 'href="/access/"').replace('href="privacy.html"', 'href="/privacy/"').replace('href="terms.html"', 'href="/terms/"').replace('href="cancel.html"', 'href="/cancel/"')
 # real forms via Netlify Forms
 body = sub1(r'<form class="book rv" id="book-form" aria-label="טופס השארת פרטים">',
   '<form class="book rv" id="book-form" aria-label="טופס השארת פרטים" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">\n      <p hidden><label>לא למילוי <input name="bot-field"></label></p>', body)
@@ -70,20 +70,20 @@ body = sub1(r"  document\.getElementById\('news-form'\).*?\n", '', body)
 header = re.search(r'<header class="site" id="site">.*?</header>', body, re.S).group(0)
 footer = re.search(r'<footer class="pad">.*?</footer>', body, re.S).group(0)
 
-meta = '<meta name="description" content="נעמי שטיינברג ג׳ושוע, עובדת סוציאלית קלינית (MSW). טיפול פרטני בגישה פסיכודינמית לנשים ונערות, בקליניקה בתל אביב ובאונליין.">'
+meta = '<meta name="description" content="נעמי שטיינברג ג׳ושוע, עובדת סוציאלית קלינית (MSW), מ.ר. 57406. טיפול פרטני בגישה פסיכודינמית לנשים ונערות, בקליניקה בתל אביב ואונליין.">'
 page = f'''<!doctype html>
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>נעמי שטיינברג ג׳ושוע · טיפול פסיכודינמי בתל אביב ובאונליין</title>
+<title>נעמי שטיינברג ג׳ושוע · טיפול פסיכודינמי בתל אביב ואונליין</title>
 {meta}
 <link rel="canonical" href="https://naomisteinberg-msw.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="נעמי שטיינברג ג׳ושוע">
 <meta property="og:title" content="נעמי שטיינברג ג׳ושוע · טיפול פסיכודינמי לנשים ונערות">
-<meta property="og:description" content="עובדת סוציאלית קלינית (MSW). טיפול פרטני בגישה פסיכודינמית, בקליניקה בתל אביב ובאונליין.">
+<meta property="og:description" content="עובדת סוציאלית קלינית (MSW). טיפול פרטני בגישה פסיכודינמית, בקליניקה בתל אביב ואונליין.">
 <meta property="og:image" content="https://naomisteinberg-msw.com/images/naomi.jpg">
 {fonts}
 <link rel="stylesheet" href="/css/site.css">
@@ -95,6 +95,7 @@ page = f'''<!doctype html>
 '''
 (root / 'src/index.html').write_text(page)
 
+footer = re.sub(r'href="#(\w[\w-]*)"', r'href="/#\1"', footer)
 header_site = re.sub(r'href="#(\w[\w-]*)"', r'href="/#\1"', header).replace(' aria-current="true"', '')
 base = f'''<!doctype html>
 <html lang="he" dir="rtl">
@@ -110,10 +111,10 @@ base = f'''<!doctype html>
 <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<a class="skip" href="#main">דילוג לתוכן</a>
+<a class="skip" href="#main">דלג לתוכן</a>
 {header_site}
 <div class="gap" aria-hidden="true"></div>
-<main id="main">
+<main id="main" tabindex="-1">
 {{{{ content | safe }}}}
 </main>
 {footer}
@@ -126,5 +127,10 @@ base = f'''<!doctype html>
 </body>
 </html>
 '''
+import re as _re
+_m=_re.search(r'  /\*spk\*/.*?/\*/spk\*/\n', page, _re.S)
+assert _m, 'sparkle block missing'
+base=base.replace('\n}\n</script>\n</body>', '\n'+_m.group(0)+'}\n</script>\n</body>',1)
+assert 'spk-layer' in base
 (root / 'src/_includes/base.njk').write_text(base)
 print('ok', len(page))

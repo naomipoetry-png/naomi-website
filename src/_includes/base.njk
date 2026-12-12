@@ -14,39 +14,65 @@
 <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<a class="skip" href="#main">דילוג לתוכן</a>
+<a class="skip" href="#main">דלג לתוכן</a>
 <header class="site" id="site">
   <div>
     <div class="row pad">
       <h1>נעמי שטיינברג ג׳ושוע</h1>
-      <p class="sub">עובדת סוציאלית קלינית (MSW) · מ.ר. 57406 · תל אביב</p>
+      <p class="sub">עובדת סוציאלית קלינית (MSW) · מ.ר. 57406</p>
     </div>
     <nav aria-label="ניווט ראשי"><ul>
       <li><a href="/#home">ראשי</a></li>
       <li><a href="/#services">טיפול פסיכודינמי</a></li>
-      <li><a href="/#about">עליי</a></li>
+      <li><a href="/#about">מי אני</a></li>
       <li class="mh"><a href="/#process">איך מתחילים</a></li>
       <li class="mh"><a href="/#faq">שאלות נפוצות</a></li>
-      <li class="mh"><a href="/blog/">מאמרים</a></li>
+      <li class="mh"><a href="/blog/">מחשבות מהקליניקה</a></li>
       <li><a href="/#contact">יצירת קשר</a></li>
     </ul></nav>
   </div>
 </header>
 <div class="gap" aria-hidden="true"></div>
-<main id="main">
+<main id="main" tabindex="-1">
 {{ content | safe }}
 </main>
 <footer class="pad">
   <div class="in">
-    <div><b>נעמי שטיינברג ג׳ושוע</b>עובדת סוציאלית קלינית (MSW) · מ.ר. 57406</div>
-    <div><b>מקום המפגש</b>תל אביב · אונליין</div>
-    <div class="em"><span>במצב חירום נפשי: ער״ן 1201 · סה״ר sahar.org.il</span><span><a href="/blog/">מאמרים</a> · <a href="https://www.instagram.com/therapywithnaomi/" target="_blank" rel="noopener">אינסטגרם</a> · <a href="/access/">הצהרת נגישות</a></span></div>
+    <div class="cols">
+      <div><b>נעמי שטיינברג ג׳ושוע</b><p>עובדת סוציאלית קלינית (MSW) · מ.ר. 57406. טיפול פרטני בגישה פסיכודינמית לנשים ונערות, בקליניקה ואונליין.</p><div class="socs"><a class="soc" href="tel:+972586000907" aria-label="טלפון"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></a><a class="soc" href="mailto:steinbergjoshua.therapy@gmail.com" aria-label="מייל"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></a><a class="soc" href="https://wa.me/972586000907" aria-label="וואטסאפ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.5 2 2 3.5 4 4l1-1 2 1c-.3 1-1 1.5-2 1.5-3 0-6-3-6-6 0-1 .5-1.7 1.5-2l1 2z"/></svg></a><a class="soc" href="https://www.instagram.com/therapywithnaomi/" aria-label="אינסטגרם" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="16.8" cy="7.2" r=".6"/></svg></a></div></div>
+      <nav aria-label="ניווט בתחתית"><b>ניווט</b><ul><li><a href="/#home">ראשי</a></li><li><a href="/#services">טיפול פסיכודינמי</a></li><li><a href="/#about">מי אני</a></li><li><a href="/#process">איך מתחילים</a></li><li><a href="/#faq">שאלות נפוצות</a></li><li><a href="/blog/">מחשבות מהקליניקה</a></li></ul></nav>
+      <div><b>יצירת קשר</b><p>טלפון / וואטסאפ: <a href="tel:+972586000907"><bdi>058-6000907</bdi></a><br><a href="mailto:steinbergjoshua.therapy@gmail.com"><bdi>steinbergjoshua.therapy@gmail.com</bdi></a></p><div class="ready"><span>מוכנה להתחיל?</span><a class="btn sm light" href="/#contact">לקביעת שיחת היכרות</a></div></div>
+    </div>
+    <div class="legal-links"><a href="/access/">הצהרת נגישות</a><a href="/privacy/">מדיניות פרטיות</a><a href="/terms/">תנאי שימוש</a><a href="/cancel/">מדיניות ביטול</a></div>
+    <div class="em"><span>© 2026 נעמי שטיינברג ג׳ושוע. כל הזכויות שמורות.</span><span>במצב חירום נפשי: ער״ן 1201 · סה״ר sahar.org.il</span></div>
   </div>
 </footer>
 <script>
 {
   const site = document.getElementById('site');
   addEventListener('scroll', () => site.classList.toggle('stuck', site.classList.contains('stuck') ? scrollY > 20 : scrollY > 140), { passive: true });
+  /*spk*/
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const layer = document.createElement('div');
+    layer.className = 'spk-layer'; layer.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(layer);
+    const light = ['#FFFFFF', '#FBEDE6', '#F1D9B8'], warm = ['#C9A06A', '#C48A80', '#D9B98C'];
+    let lx = -99, ly = -99;
+    addEventListener('pointermove', e => {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+      const x = e.clientX, y = e.clientY;
+      if (Math.hypot(x - lx, y - ly) < 10) return;
+      lx = x; ly = y;
+      const dark = !!e.target.closest?.('.hero,.navy,footer');
+      const cols = dark ? light : warm;
+      const s = document.createElement('span');
+      s.className = 'spk' + (dark ? '' : ' w');
+      s.style.cssText = `left:${x}px;top:${y}px;--s:${9 + Math.random() * 8}px;--c:${cols[Math.random() * 3 | 0]};--dx:${(Math.random() - .5) * 24}px;--dy:${8 + Math.random() * 22}px`;
+      layer.appendChild(s);
+      s.addEventListener('animationend', () => s.remove());
+    }, { passive: true });
+  }
+  /*/spk*/
 }
 </script>
 </body>
