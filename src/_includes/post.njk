@@ -8,10 +8,17 @@ layout: base.njk
     <div class="body">
       {{ content | safe }}
     </div>
+    {% if teaser %}
+    <div class="more">
+      <p class="more-t">להמשך הקריאה</p>
+      <p>הטקסט המלא, יחד עם תרגול קצר לשבוע הקרוב, נשלח במייל למי שמצטרפת ל"מחשבות מחדר הטיפול".</p>
+      <a class="btn" href="/#news-t">להצטרפות לניוזלטר</a>
+    </div>
+    {% endif %}
     <div class="end">
       <a class="back" href="/blog/">לכל המחשבות מהקליניקה</a>
       <a class="btn" href="/#contact">לקביעת שיחת היכרות</a>
-      <p class="post-meta" style="margin-top:22px">רוצה לקבל את המחשבה הבאה למייל? <a href="/#news-t">להצטרפות לניוזלטר</a></p>
+      {% if not teaser %}<p class="post-meta" style="margin-top:22px">רוצה לקבל את המחשבה הבאה למייל? <a href="/#news-t">להצטרפות לניוזלטר</a></p>{% endif %}
     </div>
   </div>
 </article>
